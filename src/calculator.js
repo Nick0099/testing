@@ -1,19 +1,7 @@
-function calculator(fst,scn,opr){
-    switch(opr){
-        case 'add':
-            return fst + scn;
-            break;
-        case 'sub':
-            return fst - scn;
-            break;
-        case 'div':
-            return fst / scn;
-            break;
-        case 'mul':
-            return fst * scn;
-            break;
-        default:
-            console.log('invalid input')
-    }
+var calculator = {
+    add:(fst,scn) => fst+scn,
+    subtract:(fst,scn) => fst-scn,
+    divide:(fst,scn) => fst/scn,
+    multiply:(fst,scn) =>  fst*scn
 }
 export default calculator;

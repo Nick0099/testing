@@ -1,14 +1,14 @@
 import calculator from "../src/calculator";
 
 test('calculate:', () =>{
-    expect(calculator(1,2,'add')).toBe(3);
+    expect(calculator.add(1,2)).toBe(3);
 });
 test('calculate:', () => {
-    expect(calculator(3,2,'sub')).toBe(1);
+    expect(calculator.subtract(3,2)).toBe(1);
 });
 test('calculate:', () => {
-    expect(calculator(4,2,'div')).toBe(2);
+    expect(calculator.divide(4,2)).toBe(2);
 });
 test('calculate:', () => {
-    expect(calculator(3,2,'mul')).toBe(6);
+    expect(calculator.multiply(3,2)).toBe(6);
 });
